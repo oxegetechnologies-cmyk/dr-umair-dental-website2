@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dr. Umair Rafique Dental Clinic in Rahim Yar Khan. Root canal, veneers, crowns, bridges, extractions, braces and modern dental care.">
+  <title>Dr. Umair Rafique | Dental Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root {
+      --navy: #06283d;
+      --blue: #1363df;
+      --cyan: #47b5ff;
+      --mint: #20c997;
+      --ink: #162536;
+      --muted: #64748b;
+      --soft: #f2f9ff;
+      --white: #ffffff;
+      --line: #d8e8f4;
+      --shadow: 0 18px 44px rgba(6, 40, 61, 0.14);
+      --radius: 8px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: var(--ink);
+      background: var(--soft);
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      color: #dff7ff;
+      background: var(--navy);
+      font-size: 0.92rem;
+    }
+
+    .topbar .container {
+      min-height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .topbar a,
+    .topbar span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid rgba(19, 99, 223, 0.12);
+      box-shadow: 0 10px 28px rgba(6, 40, 61, 0.08);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      font-weight: 800;
+      line-height: 1.12;
+    }
+
+    .logo-mark {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      color: var(--white);
+      box-shadow: 0 12px 24px rgba(19, 99, 223, 0.23);
+    }
+
+    .logo small {
+      display: block;
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-top: 4px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #2d4356;
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .nav-cta {
+      min-height: 44px;
+      padding: 11px 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      border-radius: var(--radius);
+      color: var(--white) !important;
+      background: var(--blue);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 0;
+      border-radius: var(--radius);
+      color: var(--white);
+      background: var(--blue);
+      cursor: pointer;
+    }
+
+    .hero {
+      color: var(--white);
+      min-height: calc(100vh - 118px);
+      display: grid;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(6, 40, 61, 0.94), rgba(19, 99, 223, 0.64)),
+        url("https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1800&q=82") center/cover;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 390px;
+      gap: 40px;
+      align-items: center;
+      padding: 76px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: #cbf3ff;
+      font-weight: 800;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 36px;
+      height: 2px;
+      background: var(--mint);
+    }
+
+    .hero h1 {
+      max-width: 780px;
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      line-height: 1.03;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 690px;
+      color: #e8f8ff;
+      line-height: 1.82;
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      min-height: 50px;
+      padding: 13px 22px;
+      border: 0;
+      border-radius: var(--radius);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.22s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(6, 40, 61, 0.22);
+    }
+
+    .btn.primary {
+      color: var(--white);
+      background: var(--mint);
+    }
+
+    .btn.light {
+      color: var(--navy);
+      background: var(--white);
+    }
+
+    .hero-card {
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.95);
+      color: var(--ink);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card h2 {
+      color: var(--navy);
+      font-size: 1.3rem;
+      margin-bottom: 16px;
+    }
+
+    .quick-list {
+      display: grid;
+      gap: 14px;
+      list-style: none;
+    }
+
+    .quick-list li {
+      display: flex;
+      gap: 12px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .quick-list i {
+      color: var(--mint);
+      margin-top: 4px;
+    }
+
+    section {
+      padding: 88px 0;
+    }
+
+    .section-heading {
+      max-width: 740px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      line-height: 1.78;
+    }
+
+    .services {
+      background: var(--white);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      min-height: 230px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      box-shadow: 0 14px 32px rgba(6, 40, 61, 0.08);
+      transition: 0.22s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+    }
+
+    .service-card i {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      border-radius: var(--radius);
+      color: var(--white);
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-size: 1.18rem;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      line-height: 1.72;
+      font-size: 0.95rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .about-photo {
+      overflow: hidden;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      min-height: 450px;
+    }
+
+    .about-photo img {
+      height: 100%;
+      min-height: 450px;
+      object-fit: cover;
+    }
+
+    .about-content h2 {
+      color: var(--navy);
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      line-height: 1.9;
+      margin-bottom: 17px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .feature {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white);
+      color: #30475f;
+      font-weight: 700;
+    }
+
+    .feature i {
+      color: var(--blue);
+    }
+
+    .process {
+      color: var(--white);
+      background:
+        linear-gradient(90deg, rgba(6, 40, 61, 0.94), rgba(19, 99, 223, 0.78)),
+        url("https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1800&q=82") center/cover;
+    }
+
+    .process .section-heading h2,
+    .process .section-heading p {
+      color: var(--white);
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      counter-reset: step;
+    }
+
+    .step {
+      padding: 24px;
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: "0" counter(step);
+      display: inline-grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin-bottom: 16px;
+      border-radius: var(--radius);
+      background: var(--mint);
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .step h3 {
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .step p {
+      color: #e5f7ff;
+      line-height: 1.7;
+      font-size: 0.94rem;
+    }
+
+    .contact {
+      background: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+    }
+
+    .contact-info {
+      padding: 32px;
+      border-radius: var(--radius);
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-info h2 {
+      font-size: clamp(1.9rem, 4vw, 2.7rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .contact-info p {
+      color: #dcf6ff;
+      line-height: 1.8;
+      margin-bottom: 22px;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 16px;
+      list-style: none;
+    }
+
+    .contact-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      color: #f0fbff;
+      line-height: 1.5;
+    }
+
+    .contact-list i {
+      width: 40px;
+      height: 40px;
+      flex: 0 0 40px;
+      display: grid;
+      place-items: center;
+      border-radius: var(--radius);
+      background: var(--mint);
+      color: var(--navy);
+    }
+
+    .form {
+      display: grid;
+      gap: 14px;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: #fbfdff;
+      box-shadow: 0 14px 34px rgba(6, 40, 61, 0.08);
+    }
+
+    .field {
+      display: grid;
+      gap: 8px;
+    }
+
+    .form label {
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 0.92rem;
+    }
+
+    .form input,
+    .form select,
+    .form textarea {
+      width: 100%;
+      border: 1px solid #cfe2ef;
+      border-radius: var(--radius);
+      padding: 14px 15px;
+      color: var(--ink);
+      background: var(--white);
+      font: inherit;
+      outline-color: var(--cyan);
+    }
+
+    .form textarea {
+      min-height: 128px;
+      resize: vertical;
+    }
+
+    .form .btn {
+      color: var(--white);
+      background: var(--blue);
+    }
+
+    footer {
+      color: #d9f3ff;
+      background: var(--navy);
+    }
+
+    .footer-grid {
+      width: min(var(--max), calc(100% - 32px));
+      margin: 0 auto;
+      padding: 44px 0 28px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 0.8fr;
+      gap: 30px;
+    }
+
+    footer h3 {
+      color: var(--white);
+      margin-bottom: 14px;
+      font-size: 1.08rem;
+    }
+
+    footer p,
+    footer li {
+      color: #bfeaff;
+      line-height: 1.75;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--mint);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.13);
+      padding: 18px 0;
+      text-align: center;
+      color: #acd8ec;
+      font-size: 0.92rem;
+    }
+
+    .whatsapp {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 1001;
+      width: 56px;
+      height: 56px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #25d366;
+      color: var(--white);
+      font-size: 1.55rem;
+      box-shadow: 0 16px 32px rgba(37, 211, 102, 0.34);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-grid,
+      .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero {
+        min-height: auto;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .topbar .container {
+        padding: 8px 0;
+      }
+
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        top: 78px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 13px 12px;
+      }
+
+      .nav-cta {
+        justify-content: center;
+        margin-top: 6px;
+      }
+
+      .hero-grid {
+        padding: 56px 0;
+      }
+
+      .hero-actions,
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .service-grid,
+      .steps,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+
+      .about-photo,
+      .about-photo img {
+        min-height: 340px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span><i class="fa-solid fa-location-dot"></i> Khanpur Adda, Rahim Yar Khan, Pakistan</span>
+      <a href="tel:+923106247898"><i class="fa-solid fa-phone"></i> +92 310 6247898</a>
+    </div>
+  </div>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="logo" href="#home" aria-label="Dr. Umair Rafique home">
+        <span class="logo-mark"><i class="fa-solid fa-tooth"></i></span>
+        <span>Dr. Umair Rafique<small>Dental Specialist</small></span>
+      </a>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#process">Care Process</a></li>
+        <li><a href="#contact" class="nav-cta"><i class="fa-solid fa-calendar-check"></i> Appointment</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Modern Dental Care</span>
+          <h1>Healthy Teeth, Confident Smiles</h1>
+          <p>Dr. Umair Rafique Dental Clinic provides professional dental care in Rahim Yar Khan with modern treatment planning, hygienic practice, and patient-focused comfort.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn primary"><i class="fa-solid fa-calendar-check"></i> Book Appointment</a>
+            <a href="#services" class="btn light"><i class="fa-solid fa-tooth"></i> View Services</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Clinic highlights">
+          <h2>Patient-Focused Dentistry</h2>
+          <ul class="quick-list">
+            <li><i class="fa-solid fa-circle-check"></i><span>Clean and comfortable clinic experience</span></li>
+            <li><i class="fa-solid fa-circle-check"></i><span>Clear guidance before every treatment</span></li>
+            <li><i class="fa-solid fa-circle-check"></i><span>Smile restoration, pain relief, and preventive care</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Dental Services</h2>
+          <p>Complete care for tooth pain, missing teeth, smile improvement, alignment, and long-term oral health.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <i class="fa-solid fa-syringe"></i>
+            <h3>Root Canal Treatment</h3>
+            <p>Save infected or painful teeth by removing infection and restoring the tooth with careful treatment.</p>
+          </article>
+          <article class="service-card">
+            <i class="fa-solid fa-face-smile"></i>
+            <h3>Dental Veneers</h3>
+            <p>Improve stained, chipped, uneven, or slightly misaligned teeth for a cleaner smile appearance.</p>
+          </article>
+          <article class="service-card">
+            <i class="fa-solid fa-crown"></i>
+            <h3>Dental Crowns</h3>
+            <p>Restore weakened or damaged teeth with strength, function, and natural-looking shape.</p>
+          </article>
+          <article class="service-card">
+            <i class="fa-solid fa-teeth"></i>
+            <h3>Dental Bridge</h3>
+            <p>Replace missing teeth to improve chewing, smile confidence, and proper bite support.</p>
+          </article>
+          <article class="service-card">
+            <i class="fa-solid fa-tooth"></i>
+            <h3>Dental Extractions</h3>
+            <p>Safe tooth removal for damaged, infected, or problematic teeth with patient comfort in mind.</p>
+          </article>
+          <article class="service-card">
+            <i class="fa-solid fa-teeth-open"></i>
+            <h3>Dental Braces</h3>
+            <p>Align teeth and improve bite structure with orthodontic treatment planning and follow-up care.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1100&q=82" alt="Modern dental clinic treatment room">
+        </div>
+        <div class="about-content">
+          <span class="eyebrow">About Clinic</span>
+          <h2>Careful Treatment With Modern Dental Standards</h2>
+          <p>Dr. Umair Rafique Dental Clinic focuses on high-quality dental treatment with hygiene, comfort, and clear communication. Every patient receives guidance according to their dental condition and treatment needs.</p>
+          <p>Whether you need pain relief, smile restoration, braces, crowns, bridges, or cosmetic dental care, the clinic aims to make the process simple, comfortable, and dependable.</p>
+          <div class="features">
+            <div class="feature"><i class="fa-solid fa-shield-heart"></i><span>Hygienic Care</span></div>
+            <div class="feature"><i class="fa-solid fa-user-doctor"></i><span>Professional Guidance</span></div>
+            <div class="feature"><i class="fa-solid fa-face-smile"></i><span>Comfort First</span></div>
+            <div class="feature"><i class="fa-solid fa-stethoscope"></i><span>Modern Treatments</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Simple Care Process</h2>
+          <p>From consultation to follow-up, every step is planned to keep treatment clear and comfortable.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h3>Consultation</h3>
+            <p>Discuss your concern and get a clear dental examination.</p>
+          </div>
+          <div class="step">
+            <h3>Diagnosis</h3>
+            <p>Understand the issue, treatment options, and expected outcome.</p>
+          </div>
+          <div class="step">
+            <h3>Treatment</h3>
+            <p>Receive careful treatment using hygienic clinical practice.</p>
+          </div>
+          <div class="step">
+            <h3>Follow-Up</h3>
+            <p>Get aftercare guidance for healing and long-term oral health.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Book Your Appointment</h2>
+          <p>Send your details and the form will open WhatsApp with your appointment request ready to send.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-location-dot"></i><span>Khanpur Adda, Rahim Yar Khan, Pakistan, 64200</span></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+923106247898">+92 310 6247898</a></li>
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:ur03177627645@gmail.com">ur03177627645@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="appointmentForm">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+92..." required>
+          </div>
+          <div class="field">
+            <label for="service">Service Required</label>
+            <select id="service" name="service" required>
+              <option value="">Select service</option>
+              <option>Root Canal Treatment</option>
+              <option>Dental Veneers</option>
+              <option>Dental Crowns</option>
+              <option>Dental Bridge</option>
+              <option>Dental Extractions</option>
+              <option>Dental Braces</option>
+              <option>General Consultation</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us about your dental concern" required></textarea>
+          </div>
+          <button class="btn" type="submit"><i class="fa-brands fa-whatsapp"></i> Send Appointment Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Dr. Umair Rafique Dental Clinic</h3>
+        <p>Professional dental care in Rahim Yar Khan for healthy teeth, confident smiles, and comfortable treatment.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#process">Care Process</a></li>
+          <li><a href="#contact">Appointment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+923106247898">+92 310 6247898</a></li>
+          <li><a href="mailto:ur03177627645@gmail.com">ur03177627645@gmail.com</a></li>
+          <li>Khanpur Adda, Rahim Yar Khan</li>
+          <li><a href="https://wa.me/923106247898" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Dr. Umair Rafique Dental Clinic. All Rights Reserved.
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/923106247898" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+    const appointmentForm = document.getElementById("appointmentForm");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    document.querySelectorAll(".nav-links a").forEach((link) => {
+      link.addEventListener("click", () => navLinks.classList.remove("active"));
+    });
+
+    appointmentForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
+      const clinicPhone = "923106247898";
+      const text = `Dental Appointment Request\nName: ${name}\nPhone: ${phone}\nService: ${service}\nMessage: ${message}`;
+      window.open(`https://wa.me/${clinicPhone}?text=${encodeURIComponent(text)}`, "_blank");
+    });
+  </script>
+</body>
+</html>
